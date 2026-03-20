@@ -1,0 +1,1 @@
+# wasamu-photography
