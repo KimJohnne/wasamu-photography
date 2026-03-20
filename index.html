@@ -1,0 +1,646 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width,initial-scale=1.0"/>
+<title>Wasamu Photography Studio — Nairobi</title>
+<meta name="description" content="Wasamu Photography Studio, Greenhouse Mall Ngong Road Nairobi. Professional portrait, family, graduation and event photography. Rated 4.8 stars. Book your session today."/>
+<link rel="preconnect" href="https://fonts.googleapis.com"/>
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
+<link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,wght@0,400;0,600;1,400;1,600&family=Outfit:wght@300;400;500;600&display=swap" rel="stylesheet"/>
+<style>
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+:root{
+  --ink:    #0e0e0e;
+  --ink-2:  #1a1a1a;
+  --ink-3:  #262626;
+  --ink-4:  #333;
+  --gold:   #c8a050;
+  --gold-l: #d8b870;
+  --gold-d: #a07830;
+  --chalk:  #f8f6f2;
+  --chalk-2:#f0ede8;
+  --silver: #a0a0a0;
+  --border: rgba(200,160,80,.15);
+  --font-h: 'Bodoni Moda', serif;
+  --font-b: 'Outfit', sans-serif;
+  --ease:   cubic-bezier(.4,0,.2,1);
+}
+html{scroll-behavior:smooth}
+body{font-family:var(--font-b);background:var(--ink);color:var(--chalk);line-height:1.7;overflow-x:hidden}
+::selection{background:var(--gold);color:#000}
+::-webkit-scrollbar{width:3px}
+::-webkit-scrollbar-thumb{background:var(--gold);border-radius:2px}
+img{display:block;width:100%;height:100%;object-fit:cover}
+.container{max-width:1140px;margin:0 auto;padding:0 36px}
+.sp{padding:100px 0}
+.fu{opacity:0;transform:translateY(20px);transition:opacity .7s var(--ease),transform .7s var(--ease)}
+.fu.vis{opacity:1;transform:translateY(0)}
+.fu.d1{transition-delay:.1s}.fu.d2{transition-delay:.2s}.fu.d3{transition-delay:.3s}
+
+.btn-gold{display:inline-flex;align-items:center;gap:8px;background:var(--gold);color:#000;padding:13px 28px;font-family:var(--font-b);font-size:12px;font-weight:600;letter-spacing:1px;text-transform:uppercase;border:none;cursor:pointer;border-radius:2px;transition:background .2s,transform .2s;text-decoration:none}
+.btn-gold:hover{background:var(--gold-l);transform:translateY(-2px)}
+.btn-outline-gold{display:inline-flex;align-items:center;gap:8px;background:transparent;color:var(--gold);border:1px solid var(--gold);padding:12px 26px;font-family:var(--font-b);font-size:12px;font-weight:600;letter-spacing:1px;text-transform:uppercase;cursor:pointer;border-radius:2px;transition:all .2s;text-decoration:none}
+.btn-outline-gold:hover{background:var(--gold);color:#000}
+.btn-outline-white{display:inline-flex;align-items:center;gap:8px;background:transparent;color:var(--chalk);border:1px solid rgba(248,246,242,.25);padding:12px 26px;font-family:var(--font-b);font-size:12px;font-weight:600;letter-spacing:1px;text-transform:uppercase;cursor:pointer;border-radius:2px;transition:all .2s;text-decoration:none}
+.btn-outline-white:hover{border-color:var(--chalk);background:rgba(248,246,242,.08)}
+
+.eyebrow{display:flex;align-items:center;gap:10px;margin-bottom:10px}
+.ey-line{width:24px;height:1px;background:var(--gold);flex-shrink:0}
+.ey-txt{font-size:10px;font-weight:600;letter-spacing:3px;text-transform:uppercase;color:var(--gold)}
+.sec-h2{font-family:var(--font-h);font-size:clamp(34px,4vw,52px);font-weight:400;line-height:1.1;color:var(--chalk);margin-bottom:14px}
+.sec-h2 em{font-style:italic;color:var(--gold)}
+.sec-p{color:var(--silver);font-size:15px;font-weight:300;max-width:480px;line-height:1.85}
+
+nav{position:fixed;top:0;left:0;right:0;z-index:300;transition:background .3s,border-color .3s}
+nav.solid{background:rgba(14,14,14,.97);backdrop-filter:blur(16px);border-bottom:1px solid rgba(200,160,80,.12)}
+.nav-inner{display:flex;align-items:center;justify-content:space-between;height:68px}
+.nav-logo{cursor:pointer;text-decoration:none}
+.nl-main{font-family:var(--font-h);font-size:22px;color:var(--chalk);letter-spacing:2px;line-height:1}
+.nl-sub{font-size:9px;letter-spacing:3px;text-transform:uppercase;color:var(--gold);margin-top:3px}
+.nav-links{display:flex;align-items:center;list-style:none}
+.nav-links a{padding:0 18px;height:68px;display:flex;align-items:center;font-size:11px;font-weight:500;letter-spacing:1.5px;text-transform:uppercase;color:rgba(248,246,242,.55);text-decoration:none;border-bottom:1px solid transparent;transition:color .2s,border-color .2s;cursor:pointer}
+.nav-links a:hover,.nav-links a.active{color:var(--gold);border-bottom-color:var(--gold)}
+.hbg{display:none;flex-direction:column;gap:5px;cursor:pointer;background:none;border:none}
+.hbg span{display:block;width:22px;height:1px;background:var(--chalk)}
+
+#app{transition:opacity .2s}
+#app.fading{opacity:0}
+
+footer{background:var(--ink-2);padding:64px 0 0;border-top:1px solid rgba(200,160,80,.1)}
+.ft-grid{display:grid;grid-template-columns:2fr 1fr 1fr 1fr;gap:40px;padding-bottom:48px}
+.ft-logo-name{font-family:var(--font-h);font-size:24px;color:var(--chalk);letter-spacing:2px}
+.ft-logo-tag{font-size:9px;letter-spacing:2.5px;text-transform:uppercase;color:var(--gold);margin-top:4px}
+.ft-desc{color:rgba(248,246,242,.4);font-size:13px;font-weight:300;line-height:1.8;margin-top:14px;max-width:240px}
+.ft-col h4{font-size:9px;letter-spacing:2.5px;text-transform:uppercase;color:var(--gold);margin-bottom:16px;font-weight:600}
+.ft-col ul{list-style:none;display:flex;flex-direction:column;gap:10px}
+.ft-col a,.ft-col li{color:rgba(248,246,242,.4);font-size:13px;font-weight:300;text-decoration:none;cursor:pointer;transition:color .2s}
+.ft-col a:hover{color:var(--gold)}
+.ft-bot{border-top:1px solid rgba(200,160,80,.08);padding:20px 0;display:flex;justify-content:space-between;flex-wrap:wrap;gap:10px}
+.ft-bot p{color:rgba(248,246,242,.2);font-size:12px}
+.ft-credit{color:rgba(200,160,80,.3)!important}
+
+.fg{display:flex;flex-direction:column;gap:5px;margin-bottom:14px}
+.fg label{font-size:9px;font-weight:600;letter-spacing:2px;text-transform:uppercase;color:var(--silver)}
+.fg input,.fg select,.fg textarea{background:var(--ink-3);border:1px solid rgba(200,160,80,.15);color:var(--chalk);padding:12px 14px;font-family:var(--font-b);font-size:14px;font-weight:300;border-radius:2px;outline:none;transition:border-color .2s}
+.fg input:focus,.fg select:focus,.fg textarea:focus{border-color:var(--gold)}
+.fg select option{background:var(--ink-3)}
+.fg textarea{resize:vertical}
+.fr2{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+
+@media(max-width:1024px){.ft-grid{grid-template-columns:1fr 1fr}}
+@media(max-width:768px){
+  .nav-links,.nav-bk{display:none}
+  .hbg{display:flex}
+  nav.open .nav-links{display:flex;flex-direction:column;position:absolute;top:68px;left:0;right:0;background:var(--ink);border-bottom:1px solid rgba(200,160,80,.1);padding:8px 0;gap:0}
+  nav.open .nav-links a{height:46px;padding-left:24px;border-bottom:1px solid rgba(200,160,80,.06);color:rgba(248,246,242,.6)}
+  .fr2{grid-template-columns:1fr}
+  .ft-grid{grid-template-columns:1fr}
+}
+</style>
+</head>
+<body>
+
+<nav id="nav">
+  <div class="container nav-inner">
+    <div class="nav-logo" onclick="go('home')">
+      <div class="nl-main">WASAMU</div>
+      <div class="nl-sub">Photography Studio · Nairobi</div>
+    </div>
+    <ul class="nav-links">
+      <li><a onclick="go('home')">Home</a></li>
+      <li><a onclick="go('services')">Services</a></li>
+      <li><a onclick="go('portfolio')">Portfolio</a></li>
+      <li><a onclick="go('contact')">Book a Session</a></li>
+    </ul>
+    <button class="btn-gold nav-bk" onclick="go('contact')" style="font-size:11px;padding:10px 20px">Book Now</button>
+    <button class="hbg" id="hbg"><span></span><span></span><span></span></button>
+  </div>
+</nav>
+
+<div id="app"></div>
+
+<!-- ═══ HOME ═══ -->
+<template id="t-home">
+<style>
+.hero{height:100vh;min-height:700px;display:grid;grid-template-columns:1fr 1fr;overflow:hidden;position:relative}
+.hero-left{background:var(--ink-2);display:flex;align-items:center;padding:120px 0 80px;position:relative;overflow:hidden}
+.hero-left::before{content:'';position:absolute;bottom:-20%;right:-20%;width:70%;height:80%;border-radius:50%;background:radial-gradient(circle,rgba(200,160,80,.06) 0%,transparent 70%)}
+.hero-left-con{padding:0 0 0 calc((100vw - 1140px)/2 + 36px);max-width:calc((100vw - 1140px)/2 + 36px + 570px)}
+.hero-eyebrow{display:flex;align-items:center;gap:10px;margin-bottom:24px}
+.hero-eyebrow-line{width:32px;height:1px;background:var(--gold)}
+.hero-eyebrow-txt{font-size:10px;font-weight:600;letter-spacing:3px;text-transform:uppercase;color:var(--gold)}
+.hero h1{font-family:var(--font-h);font-size:clamp(48px,5.5vw,76px);font-weight:400;color:var(--chalk);line-height:.95;letter-spacing:-.5px;margin-bottom:22px}
+.hero h1 em{font-style:italic;color:var(--gold)}
+.hero-sub{color:var(--silver);font-size:16px;font-weight:300;line-height:1.85;max-width:400px;margin-bottom:36px}
+.hero-acts{display:flex;gap:12px;flex-wrap:wrap;margin-bottom:52px}
+.hero-stats{display:flex;gap:28px;border-top:1px solid rgba(200,160,80,.15);padding-top:24px}
+.hs-n{font-family:var(--font-h);font-size:28px;color:var(--gold);line-height:1}
+.hs-l{font-size:10px;color:rgba(248,246,242,.4);margin-top:4px;letter-spacing:.5px;font-weight:300}
+.hero-right{position:relative;overflow:hidden}
+.hero-right img{filter:brightness(.85)}
+.hero-right::before{content:'';position:absolute;left:0;top:0;bottom:0;width:60px;background:linear-gradient(to right,var(--ink-2),transparent);z-index:1}
+.hr-caption{position:absolute;bottom:40px;left:40px;z-index:2}
+.hr-caption-line{width:32px;height:1px;background:var(--gold);margin-bottom:10px}
+.hr-caption-txt{font-size:10px;letter-spacing:2.5px;text-transform:uppercase;color:rgba(248,246,242,.5)}
+
+/* packages */
+.pkg-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1px;background:rgba(200,160,80,.1)}
+.pkg-card{background:var(--ink-2);padding:36px 32px;transition:background .2s;position:relative;overflow:hidden}
+.pkg-card::before{content:'';position:absolute;top:0;left:0;right:0;height:1px;background:var(--gold);transform:scaleX(0);transform-origin:left;transition:transform .4s}
+.pkg-card:hover{background:var(--ink-3)}
+.pkg-card:hover::before{transform:scaleX(1)}
+.pkg-num{font-family:var(--font-h);font-size:48px;font-weight:400;color:rgba(200,160,80,.15);line-height:1;margin-bottom:16px}
+.pkg-name{font-family:var(--font-h);font-size:22px;color:var(--chalk);margin-bottom:8px}
+.pkg-desc{font-size:13px;color:var(--silver);font-weight:300;line-height:1.7;margin-bottom:20px}
+.pkg-price{font-family:var(--font-h);font-size:28px;color:var(--gold)}
+.pkg-price span{font-size:13px;color:var(--silver);font-family:var(--font-b);font-weight:300}
+.pkg-features{display:flex;flex-direction:column;gap:8px;margin-top:16px;padding-top:16px;border-top:1px solid rgba(200,160,80,.1)}
+.pf-item{display:flex;align-items:center;gap:8px;font-size:12px;color:rgba(248,246,242,.6);font-weight:300}
+.pf-item::before{content:'✓';color:var(--gold);font-size:11px;font-weight:600;flex-shrink:0}
+
+/* work grid */
+.work-grid{display:grid;grid-template-columns:2fr 1fr 1fr;grid-template-rows:300px 300px;gap:3px}
+.work-item{overflow:hidden;position:relative;cursor:pointer}
+.work-item.tall{grid-row:span 2}
+.work-item img{filter:grayscale(20%) brightness(.85);transition:transform .6s,filter .4s}
+.work-item:hover img{transform:scale(1.05);filter:grayscale(0%) brightness(.95)}
+.work-label{position:absolute;bottom:0;left:0;right:0;padding:16px 18px;background:linear-gradient(to top,rgba(14,14,14,.85) 0%,transparent 100%);transform:translateY(100%);transition:transform .3s}
+.work-item:hover .work-label{transform:translateY(0)}
+.wl-type{font-size:9px;font-weight:600;letter-spacing:2px;text-transform:uppercase;color:var(--gold)}
+.wl-title{font-size:13px;color:var(--chalk);margin-top:2px;font-weight:400}
+
+/* why */
+.why-grid{display:grid;grid-template-columns:1fr 1fr;gap:80px;align-items:center}
+.why-img-wrap{position:relative;height:560px}
+.wi-main{position:absolute;top:0;left:0;width:80%;height:80%;overflow:hidden;border-radius:2px}
+.wi-accent{position:absolute;bottom:0;right:0;width:55%;height:52%;overflow:hidden;border-radius:2px;border:3px solid var(--ink)}
+.wi-badge{position:absolute;top:50%;left:65%;transform:translate(-50%,-50%);background:var(--gold);padding:16px 20px;border-radius:2px;z-index:2;text-align:center}
+.wib-n{font-family:var(--font-h);font-size:32px;color:#000;line-height:1}
+.wib-l{font-size:9px;letter-spacing:2px;text-transform:uppercase;color:rgba(0,0,0,.6);margin-top:3px}
+.why-points{display:flex;flex-direction:column;gap:24px;margin-top:28px}
+.wp{display:flex;align-items:flex-start;gap:16px}
+.wp-num{width:36px;height:36px;border:1px solid var(--gold);border-radius:50%;display:flex;align-items:center;justify-content:center;font-family:var(--font-h);font-size:14px;color:var(--gold);flex-shrink:0}
+.wp-title{font-size:14px;font-weight:500;color:var(--chalk);margin-bottom:3px}
+.wp-desc{font-size:13px;color:var(--silver);font-weight:300;line-height:1.65}
+
+/* testimonials */
+.testi-scroller{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.testi{background:var(--ink-2);border:1px solid rgba(200,160,80,.1);padding:28px;border-radius:2px}
+.ts-stars{color:var(--gold);font-size:12px;letter-spacing:1px;margin-bottom:12px}
+.ts-txt{font-family:var(--font-h);font-size:15px;font-style:italic;color:var(--chalk);line-height:1.75;margin-bottom:18px;font-weight:400;opacity:.85}
+.ts-name{font-size:12px;font-weight:500;color:var(--chalk);opacity:.7}
+.ts-type{font-size:10px;color:var(--gold);letter-spacing:1px;text-transform:uppercase;margin-top:3px}
+
+/* cta */
+.cta{background:var(--chalk-2);padding:96px 0;text-align:center;position:relative;overflow:hidden}
+.cta-inner{position:relative;z-index:1}
+.cta h2{font-family:var(--font-h);font-size:clamp(38px,5vw,64px);color:var(--ink);font-weight:400;margin-bottom:14px}
+.cta h2 em{font-style:italic;color:var(--gold-d)}
+.cta p{color:var(--ink-4);font-size:16px;font-weight:300;max-width:440px;margin:0 auto 36px;line-height:1.8}
+.cta-acts{display:flex;gap:14px;justify-content:center;flex-wrap:wrap}
+
+@media(max-width:1024px){
+  .pkg-grid{grid-template-columns:1fr}
+  .testi-scroller{grid-template-columns:1fr 1fr}
+  .why-grid{grid-template-columns:1fr;gap:40px}
+  .why-img-wrap{height:320px}
+  .wi-badge{display:none}
+  .work-grid{grid-template-columns:1fr 1fr;grid-template-rows:auto}
+  .work-item.tall{grid-row:span 1;height:240px}
+  .work-item{height:240px}
+}
+@media(max-width:768px){
+  .hero{grid-template-columns:1fr}
+  .hero-right{height:340px}
+  .hero-left-con{padding:0 36px}
+  .hero-right::before{display:none}
+  .testi-scroller{grid-template-columns:1fr}
+  .work-grid{grid-template-columns:1fr}
+  .work-item{height:220px}
+}
+</style>
+
+<section class="hero">
+  <div class="hero-left">
+    <div class="hero-left-con">
+      <div class="hero-eyebrow"><div class="hero-eyebrow-line"></div><div class="hero-eyebrow-txt">Greenhouse Mall · Ngong Rd · Nairobi</div></div>
+      <h1>Stories<br/>told in<br/><em>light.</em></h1>
+      <p class="hero-sub">Wasamu Photography Studio — professional portrait, family, graduation, and event photography. Trusted by hundreds of Nairobi clients for stunning, memorable images.</p>
+      <div class="hero-acts">
+        <button class="btn-gold" onclick="go('contact')">Book Your Session →</button>
+        <button class="btn-outline-white" onclick="go('portfolio')">View Our Work</button>
+      </div>
+      <div class="hero-stats">
+        <div><div class="hs-n">4.8</div><div class="hs-l">Google Rating</div></div>
+        <div><div class="hs-n">135</div><div class="hs-l">Reviews</div></div>
+        <div><div class="hs-n">10+</div><div class="hs-l">Years Experience</div></div>
+      </div>
+    </div>
+  </div>
+  <div class="hero-right">
+    <img src="https://images.unsplash.com/photo-1516035069371-29a1b244cc32?w=900&q=85&fit=crop" alt="Photography studio"/>
+    <div class="hr-caption"><div class="hr-caption-line"></div><div class="hr-caption-txt">Greenhouse Mall · Ngong Road</div></div>
+  </div>
+</section>
+
+<!-- PACKAGES -->
+<section class="sp" style="background:var(--ink)">
+  <div class="container">
+    <div style="margin-bottom:52px;text-align:center" class="fu">
+      <div class="eyebrow" style="justify-content:center"><div class="ey-line"></div><div class="ey-txt">What We Offer</div></div>
+      <h2 class="sec-h2" style="text-align:center">Photography <em>packages</em></h2>
+      <p class="sec-p" style="margin:0 auto">From a quick individual portrait to a full-day event shoot — we have a package for every occasion and every budget.</p>
+    </div>
+    <div class="pkg-grid fu">
+      <div class="pkg-card">
+        <div class="pkg-num">01</div>
+        <div class="pkg-name">Portrait Session</div>
+        <div class="pkg-desc">Individual or couple shoots — headshots, personal branding, Instagram content, creative portraits. Styled in-studio or on location.</div>
+        <div class="pkg-price">From KES 3,500 <span>/ session</span></div>
+        <div class="pkg-features">
+          <div class="pf-item">1-hour studio session</div>
+          <div class="pf-item">Multiple outfit changes</div>
+          <div class="pf-item">10+ edited digital images</div>
+          <div class="pf-item">Delivered within 48 hours</div>
+        </div>
+      </div>
+      <div class="pkg-card">
+        <div class="pkg-num">02</div>
+        <div class="pkg-name">Family & Group Session</div>
+        <div class="pkg-desc">Family portraits, couple sessions, and group photographs — relaxed, fun, and beautifully composed to capture genuine moments.</div>
+        <div class="pkg-price">From KES 5,000 <span>/ session</span></div>
+        <div class="pkg-features">
+          <div class="pf-item">Up to 8 people</div>
+          <div class="pf-item">1.5-hour session</div>
+          <div class="pf-item">20+ edited digital images</div>
+          <div class="pf-item">Printed photos available</div>
+        </div>
+      </div>
+      <div class="pkg-card">
+        <div class="pkg-num">03</div>
+        <div class="pkg-name">Graduation & Events</div>
+        <div class="pkg-desc">Graduation photos, birthday shoots, corporate headshots, and special occasion photography — meaningful images for life's milestones.</div>
+        <div class="pkg-price">From KES 4,500 <span>/ session</span></div>
+        <div class="pkg-features">
+          <div class="pf-item">Indoor & outdoor options</div>
+          <div class="pf-item">Props & styling available</div>
+          <div class="pf-item">25+ edited digital images</div>
+          <div class="pf-item">Same-day preview images</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- RECENT WORK -->
+<section style="background:var(--ink-2);padding:72px 0">
+  <div class="container">
+    <div style="display:flex;align-items:flex-end;justify-content:space-between;margin-bottom:36px" class="fu">
+      <div>
+        <div class="eyebrow"><div class="ey-line"></div><div class="ey-txt">Our Work</div></div>
+        <h2 class="sec-h2">Recent <em>sessions</em></h2>
+      </div>
+      <button class="btn-outline-gold" onclick="go('portfolio')" style="flex-shrink:0">View All Work →</button>
+    </div>
+    <div class="work-grid fu">
+      <div class="work-item tall"><img loading="lazy" src="https://images.unsplash.com/photo-1531746020798-e6953c6e8e04?w=700&q=80&fit=crop" alt="Portrait"/><div class="work-label"><div class="wl-type">Portrait</div><div class="wl-title">Professional Portraits</div></div></div>
+      <div class="work-item"><img loading="lazy" src="https://images.unsplash.com/photo-1606216794074-735e91aa2c92?w=600&q=80&fit=crop" alt="Graduation"/><div class="work-label"><div class="wl-type">Graduation</div><div class="wl-title">Class of 2024</div></div></div>
+      <div class="work-item"><img loading="lazy" src="https://images.unsplash.com/photo-1537633552985-df8429e8048b?w=600&q=80&fit=crop" alt="Family"/><div class="work-label"><div class="wl-type">Family</div><div class="wl-title">Family Portraits</div></div></div>
+      <div class="work-item"><img loading="lazy" src="https://images.unsplash.com/photo-1519741497674-611481863552?w=600&q=80&fit=crop" alt="Wedding"/><div class="work-label"><div class="wl-type">Events</div><div class="wl-title">Event Photography</div></div></div>
+      <div class="work-item"><img loading="lazy" src="https://images.unsplash.com/photo-1504257432389-52343af06ae3?w=600&q=80&fit=crop" alt="Corporate"/><div class="work-label"><div class="wl-type">Corporate</div><div class="wl-title">Brand & Headshots</div></div></div>
+    </div>
+  </div>
+</section>
+
+<!-- WHY WASAMU -->
+<section class="sp" style="background:var(--ink)">
+  <div class="container">
+    <div class="why-grid">
+      <div class="why-img-wrap fu">
+        <div class="wi-main"><img loading="lazy" src="https://images.unsplash.com/photo-1516035069371-29a1b244cc32?w=800&q=80&fit=crop" alt="Photography studio"/></div>
+        <div class="wi-accent"><img loading="lazy" src="https://images.unsplash.com/photo-1531746020798-e6953c6e8e04?w=600&q=80&fit=crop" alt="Portrait"/></div>
+        <div class="wi-badge"><div class="wib-n">4.8</div><div class="wib-l">Stars on Google</div></div>
+      </div>
+      <div class="fu d1">
+        <div class="eyebrow"><div class="ey-line"></div><div class="ey-txt">Why Wasamu</div></div>
+        <h2 class="sec-h2">Photography that<br/><em>captures you</em></h2>
+        <p class="sec-p" style="margin-bottom:8px">At Wasamu Photography, we believe the best photos are the ones where you feel completely yourself — not stiff, not forced, just genuinely you.</p>
+        <div class="why-points">
+          <div class="wp"><div class="wp-num">01</div><div><div class="wp-title">We Make You Comfortable</div><div class="wp-desc">Our team creates a relaxed, fun shoot experience — whether you're camera-shy or a natural.</div></div></div>
+          <div class="wp"><div class="wp-num">02</div><div><div class="wp-title">Your Music, Your Vibe</div><div class="wp-desc">Play your own playlist and bring your personality. We capture who you actually are.</div></div></div>
+          <div class="wp"><div class="wp-num">03</div><div><div class="wp-title">Fast Turnaround</div><div class="wp-desc">Edited images delivered promptly — you won't be waiting weeks for your photos.</div></div></div>
+          <div class="wp"><div class="wp-num">04</div><div><div class="wp-title">Outstanding Quality</div><div class="wp-desc">The quality of our images has left clients speechless. We raise the bar every shoot.</div></div></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- TESTIMONIALS -->
+<section class="sp" style="background:var(--ink-2)">
+  <div class="container">
+    <div style="text-align:center;margin-bottom:48px" class="fu">
+      <div class="eyebrow" style="justify-content:center"><div class="ey-line"></div><div class="ey-txt">Client Reviews</div></div>
+      <h2 class="sec-h2" style="text-align:center">What our clients say<br/>about <em>Wasamu</em></h2>
+    </div>
+    <div class="testi-scroller">
+      <div class="testi fu"><div class="ts-stars">★★★★★</div><p class="ts-txt">"I've been doing my shoots at Wasamu for a while now, referring friends too — because every experience leaves us happy. They make you feel in your element as they capture you in your truest form."</p><div class="ts-name">Verified Client</div><div class="ts-type">Portrait Session</div></div>
+      <div class="testi fu d1"><div class="ts-stars">★★★★★</div><p class="ts-txt">"The quality of the images is superb, edited beautifully. I now have a collection of memories I will treasure forever. Highly recommend Wasamu Photography for all your events."</p><div class="ts-name">Verified Client</div><div class="ts-type">Event Photography</div></div>
+      <div class="testi fu d2"><div class="ts-stars">★★★★★</div><p class="ts-txt">"The best customer service I've experienced at a studio. Very accommodating, clean, efficient and professional. The photos turned out AMAZING. Will always be my first choice."</p><div class="ts-name">Verified Client</div><div class="ts-type">Family Session</div></div>
+    </div>
+  </div>
+</section>
+
+<!-- CTA -->
+<div class="cta">
+  <div class="container cta-inner fu">
+    <h2>Ready to create<br/><em>something beautiful?</em></h2>
+    <p>Book your session today. We're at Greenhouse Mall on Ngong Road — easy to reach from anywhere in Nairobi.</p>
+    <div class="cta-acts">
+      <button class="btn-gold" onclick="go('contact')" style="font-size:13px">Book Your Session →</button>
+      <a href="https://wa.me/254757006658" target="_blank" class="btn-outline-gold">WhatsApp Us</a>
+    </div>
+  </div>
+</div>
+</template>
+
+<!-- ═══ SERVICES ═══ -->
+<template id="t-services">
+<style>
+.sv-hero{background:var(--ink-2);padding:140px 0 72px;border-bottom:1px solid rgba(200,160,80,.1)}
+.bc{font-size:10px;letter-spacing:1.5px;text-transform:uppercase;color:rgba(248,246,242,.3);margin-bottom:18px;cursor:pointer}
+.bc span{color:var(--gold)}
+.svc-grid{display:grid;grid-template-columns:1fr 1fr 1fr;gap:1px;background:rgba(200,160,80,.1)}
+.svc-card{background:var(--ink-2);padding:36px 32px;transition:background .2s;cursor:pointer}
+.svc-card:hover{background:var(--ink-3)}
+.svc-img{height:200px;overflow:hidden;margin:-36px -32px 24px;position:relative}
+.svc-img img{filter:brightness(.8);transition:filter .4s,transform .5s}
+.svc-card:hover .svc-img img{filter:brightness(.9);transform:scale(1.03)}
+.svc-img::after{content:'';position:absolute;inset:0;background:linear-gradient(to bottom,transparent 50%,var(--ink-2) 100%)}
+.svc-name{font-family:var(--font-h);font-size:22px;color:var(--chalk);margin-bottom:8px}
+.svc-desc{font-size:13px;color:var(--silver);font-weight:300;line-height:1.7;margin-bottom:16px}
+.svc-price{font-family:var(--font-h);font-size:24px;color:var(--gold)}
+.svc-price span{font-size:13px;color:var(--silver);font-family:var(--font-b);font-weight:300}
+@media(max-width:900px){.svc-grid{grid-template-columns:1fr}}
+</style>
+<div class="sv-hero">
+  <div class="container">
+    <div class="bc" onclick="go('home')">Home / <span>Services</span></div>
+    <div class="eyebrow"><div class="ey-line"></div><div class="ey-txt">What We Offer</div></div>
+    <h1 style="font-family:var(--font-h);font-size:clamp(48px,6vw,80px);font-weight:400;color:var(--chalk);line-height:.92;margin:10px 0 16px">Our <em style="font-style:italic">Services</em></h1>
+    <p style="color:var(--silver);font-size:16px;font-weight:300;max-width:500px;line-height:1.8">Every type of photography shoot — done professionally, delivered fast, and guaranteed to exceed your expectations.</p>
+  </div>
+</div>
+<section style="background:var(--ink);padding:72px 0">
+  <div class="container">
+    <div class="svc-grid fu">
+      <div class="svc-card">
+        <div class="svc-img"><img loading="lazy" src="https://images.unsplash.com/photo-1531746020798-e6953c6e8e04?w=700&q=80&fit=crop" alt="Portraits"/></div>
+        <div class="svc-name">Portrait Photography</div>
+        <div class="svc-desc">Individual portraits, professional headshots, personal branding, and creative self-expression shoots. In-studio and on-location options available.</div>
+        <div class="svc-price">From KES 3,500 <span>/ session</span></div>
+        <div style="margin-top:20px"><button class="btn-outline-gold" onclick="go('contact')" style="font-size:11px;padding:10px 20px">Book Now →</button></div>
+      </div>
+      <div class="svc-card">
+        <div class="svc-img"><img loading="lazy" src="https://images.unsplash.com/photo-1606216794074-735e91aa2c92?w=700&q=80&fit=crop" alt="Graduation"/></div>
+        <div class="svc-name">Graduation Photography</div>
+        <div class="svc-desc">Celebrate your achievement with professional graduation photos. Individual and group sessions, in-studio and outdoor, with props and styling.</div>
+        <div class="svc-price">From KES 4,500 <span>/ session</span></div>
+        <div style="margin-top:20px"><button class="btn-outline-gold" onclick="go('contact')" style="font-size:11px;padding:10px 20px">Book Now →</button></div>
+      </div>
+      <div class="svc-card">
+        <div class="svc-img"><img loading="lazy" src="https://images.unsplash.com/photo-1537633552985-df8429e8048b?w=700&q=80&fit=crop" alt="Family"/></div>
+        <div class="svc-name">Family & Group Sessions</div>
+        <div class="svc-desc">Capture your family at this moment in time. Relaxed, fun sessions for families of all sizes — indoors in our beautifully lit studio or outdoors on location.</div>
+        <div class="svc-price">From KES 5,000 <span>/ session</span></div>
+        <div style="margin-top:20px"><button class="btn-outline-gold" onclick="go('contact')" style="font-size:11px;padding:10px 20px">Book Now →</button></div>
+      </div>
+      <div class="svc-card">
+        <div class="svc-img"><img loading="lazy" src="https://images.unsplash.com/photo-1519741497674-611481863552?w=700&q=80&fit=crop" alt="Events"/></div>
+        <div class="svc-name">Event Photography</div>
+        <div class="svc-desc">Corporate events, birthday parties, product launches, and live events covered professionally. Discreet, thorough, and beautifully captured.</div>
+        <div class="svc-price">From KES 15,000 <span>/ event</span></div>
+        <div style="margin-top:20px"><button class="btn-outline-gold" onclick="go('contact')" style="font-size:11px;padding:10px 20px">Book Now →</button></div>
+      </div>
+      <div class="svc-card">
+        <div class="svc-img"><img loading="lazy" src="https://images.unsplash.com/photo-1504257432389-52343af06ae3?w=700&q=80&fit=crop" alt="Corporate"/></div>
+        <div class="svc-name">Corporate & Brand Photography</div>
+        <div class="svc-desc">Professional headshots for teams, brand campaign photography, office environment shoots, and product photography. Delivered in formats ready for web and print.</div>
+        <div class="svc-price">From KES 8,000 <span>/ session</span></div>
+        <div style="margin-top:20px"><button class="btn-outline-gold" onclick="go('contact')" style="font-size:11px;padding:10px 20px">Book Now →</button></div>
+      </div>
+      <div class="svc-card">
+        <div class="svc-img"><img loading="lazy" src="https://images.unsplash.com/photo-1606216794074-735e91aa2c92?w=700&q=80&fit=crop" alt="Birthdays"/></div>
+        <div class="svc-name">Birthday & Special Occasion</div>
+        <div class="svc-desc">Birthdays, anniversaries, maternity shoots, and milestone celebrations. Creative, styled sessions that tell your story in your own way.</div>
+        <div class="svc-price">From KES 4,000 <span>/ session</span></div>
+        <div style="margin-top:20px"><button class="btn-outline-gold" onclick="go('contact')" style="font-size:11px;padding:10px 20px">Book Now →</button></div>
+      </div>
+    </div>
+  </div>
+</section>
+</template>
+
+<!-- ═══ PORTFOLIO ═══ -->
+<template id="t-portfolio">
+<style>
+.pf-hero{background:var(--ink-2);padding:140px 0 72px;border-bottom:1px solid rgba(200,160,80,.1)}
+.bc{font-size:10px;letter-spacing:1.5px;text-transform:uppercase;color:rgba(248,246,242,.3);margin-bottom:18px;cursor:pointer}
+.bc span{color:var(--gold)}
+.pf-mosaic{display:grid;grid-template-columns:repeat(3,1fr);gap:3px}
+.pf-item{overflow:hidden;position:relative;cursor:pointer;height:300px}
+.pf-item.big{grid-column:span 2;height:400px}
+.pf-item img{filter:grayscale(15%) brightness(.85);transition:transform .5s,filter .4s}
+.pf-item:hover img{transform:scale(1.05);filter:grayscale(0%) brightness(.95)}
+.pf-ov{position:absolute;inset:0;background:rgba(200,160,80,0);display:flex;align-items:flex-end;padding:20px;transition:background .3s}
+.pf-item:hover .pf-ov{background:rgba(200,160,80,.12)}
+.pf-label{opacity:0;transition:opacity .3s;color:var(--chalk)}
+.pf-item:hover .pf-label{opacity:1}
+.pf-ltype{font-size:9px;font-weight:600;letter-spacing:2px;text-transform:uppercase;color:var(--gold)}
+.pf-ltitle{font-size:14px;margin-top:3px}
+@media(max-width:768px){
+  .pf-mosaic{grid-template-columns:1fr 1fr}
+  .pf-item.big{grid-column:span 1;height:220px}
+  .pf-item{height:220px}
+}
+</style>
+<div class="pf-hero">
+  <div class="container">
+    <div class="bc" onclick="go('home')">Home / <span>Portfolio</span></div>
+    <div class="eyebrow"><div class="ey-line"></div><div class="ey-txt">Our Work</div></div>
+    <h1 style="font-family:var(--font-h);font-size:clamp(48px,6vw,80px);font-weight:400;color:var(--chalk);line-height:.92;margin:10px 0 16px">Our <em style="font-style:italic">Portfolio</em></h1>
+    <p style="color:var(--silver);font-size:16px;font-weight:300;max-width:500px;line-height:1.8">A selection of our recent work — portraits, families, graduates, events, and everything in between.</p>
+  </div>
+</div>
+<section style="background:var(--ink);padding:60px 0">
+  <div class="pf-mosaic fu">
+    <div class="pf-item big"><img loading="lazy" src="https://images.unsplash.com/photo-1531746020798-e6953c6e8e04?w=900&q=80&fit=crop" alt="Portrait"/><div class="pf-ov"><div class="pf-label"><div class="pf-ltype">Portrait</div><div class="pf-ltitle">Professional Portraits</div></div></div></div>
+    <div class="pf-item"><img loading="lazy" src="https://images.unsplash.com/photo-1606216794074-735e91aa2c92?w=600&q=80&fit=crop" alt="Graduation"/><div class="pf-ov"><div class="pf-label"><div class="pf-ltype">Graduation</div><div class="pf-ltitle">Class of 2024</div></div></div></div>
+    <div class="pf-item"><img loading="lazy" src="https://images.unsplash.com/photo-1537633552985-df8429e8048b?w=600&q=80&fit=crop" alt="Family"/><div class="pf-ov"><div class="pf-label"><div class="pf-ltype">Family</div><div class="pf-ltitle">Family Session</div></div></div></div>
+    <div class="pf-item"><img loading="lazy" src="https://images.unsplash.com/photo-1516035069371-29a1b244cc32?w=600&q=80&fit=crop" alt="Studio"/><div class="pf-ov"><div class="pf-label"><div class="pf-ltype">Studio</div><div class="pf-ltitle">Studio Session</div></div></div></div>
+    <div class="pf-item big"><img loading="lazy" src="https://images.unsplash.com/photo-1519741497674-611481863552?w=900&q=80&fit=crop" alt="Events"/><div class="pf-ov"><div class="pf-label"><div class="pf-ltype">Event</div><div class="pf-ltitle">Event Photography</div></div></div></div>
+    <div class="pf-item"><img loading="lazy" src="https://images.unsplash.com/photo-1504257432389-52343af06ae3?w=600&q=80&fit=crop" alt="Corporate"/><div class="pf-ov"><div class="pf-label"><div class="pf-ltype">Corporate</div><div class="pf-ltitle">Brand Shoot</div></div></div></div>
+    <div class="pf-item"><img loading="lazy" src="https://images.unsplash.com/photo-1606216794074-735e91aa2c92?w=600&q=80&fit=crop" alt="Birthday"/><div class="pf-ov"><div class="pf-label"><div class="pf-ltype">Birthday</div><div class="pf-ltitle">Birthday Session</div></div></div></div>
+    <div class="pf-item"><img loading="lazy" src="https://images.unsplash.com/photo-1531746020798-e6953c6e8e04?w=600&q=80&fit=crop" alt="Portraits"/><div class="pf-ov"><div class="pf-label"><div class="pf-ltype">Portrait</div><div class="pf-ltitle">Individual Portrait</div></div></div></div>
+  </div>
+  <div style="text-align:center;padding:48px 0">
+    <p style="font-size:13px;color:rgba(248,246,242,.35);letter-spacing:1px;margin-bottom:8px">Follow us for daily work</p>
+    <p style="font-family:var(--font-h);font-size:20px;font-style:italic;color:var(--gold)">@wasamu_photography</p>
+    <div style="margin-top:24px"><button class="btn-gold" onclick="go('contact')">Book Your Session →</button></div>
+  </div>
+</section>
+</template>
+
+<!-- ═══ CONTACT ═══ -->
+<template id="t-contact">
+<style>
+.ct-hero{background:var(--ink-2);padding:140px 0 72px;border-bottom:1px solid rgba(200,160,80,.1)}
+.bc{font-size:10px;letter-spacing:1.5px;text-transform:uppercase;color:rgba(248,246,242,.3);margin-bottom:18px;cursor:pointer}
+.bc span{color:var(--gold)}
+.ct-layout{display:grid;grid-template-columns:1fr 1fr;gap:0}
+.ct-info{background:var(--gold);padding:64px 52px}
+.ct-info h2{font-family:var(--font-h);font-size:36px;color:#000;font-weight:400;margin-bottom:12px}
+.ct-info p{color:rgba(0,0,0,.7);font-size:15px;font-weight:300;line-height:1.8;margin-bottom:36px}
+.cd-lbl{font-size:9px;font-weight:600;letter-spacing:2px;text-transform:uppercase;color:rgba(0,0,0,.5);margin-bottom:4px}
+.cd-val{font-size:14px;color:#000;font-weight:400;line-height:1.5}
+.ct-form-wrap{background:var(--ink-3);padding:64px 52px}
+.form-sub{width:100%;background:var(--gold);color:#000;border:none;padding:14px;font-family:var(--font-b);font-size:12px;font-weight:700;letter-spacing:1px;text-transform:uppercase;border-radius:2px;cursor:pointer;transition:background .2s;margin-top:6px}
+.form-sub:hover{background:var(--gold-l)}
+@media(max-width:768px){
+  .ct-layout{grid-template-columns:1fr}
+  .ct-info,.ct-form-wrap{padding:44px 28px}
+}
+</style>
+<div class="ct-hero">
+  <div class="container">
+    <div class="bc" onclick="go('home')">Home / <span>Book a Session</span></div>
+    <div class="eyebrow"><div class="ey-line"></div><div class="ey-txt">Let's Shoot</div></div>
+    <h1 style="font-family:var(--font-h);font-size:clamp(48px,6vw,80px);font-weight:400;color:var(--chalk);line-height:.92;margin:10px 0 16px">Book your <em style="font-style:italic">session</em></h1>
+    <p style="color:var(--silver);font-size:16px;font-weight:300;max-width:500px;line-height:1.8">Tell us what you're looking for and we'll make it happen. Easy booking, fast response, exceptional results.</p>
+  </div>
+</div>
+<div class="ct-layout">
+  <div class="ct-info">
+    <h2>Let's create something great</h2>
+    <p>Book your session and we'll confirm availability and details within the hour. Walk-ins also welcome during opening hours.</p>
+    <div style="display:flex;flex-direction:column;gap:20px">
+      <div><div class="cd-lbl">Location</div><div class="cd-val">Greenhouse Mall, Ngong Road, Nairobi</div></div>
+      <div><div class="cd-lbl">Phone / WhatsApp</div><div class="cd-val">+254 757 006 658</div></div>
+      <div><div class="cd-lbl">Opening Hours</div><div class="cd-val">Mon – Fri: 9:00 AM – 5:00 PM<br/>Saturday: 10:00 AM – 4:00 PM<br/>Sunday: Closed</div></div>
+      <div><div class="cd-lbl">Turnaround</div><div class="cd-val">Edited images delivered within 24–72 hours</div></div>
+    </div>
+    <div style="margin-top:36px;padding-top:24px;border-top:1px solid rgba(0,0,0,.15)">
+      <a href="https://wa.me/254757006658" target="_blank" class="btn-forest" style="background:rgba(0,0,0,.15);color:#000;border:1px solid rgba(0,0,0,.2);font-size:12px;padding:11px 22px">WhatsApp Directly →</a>
+    </div>
+  </div>
+  <div class="ct-form-wrap">
+    <h3 style="font-family:var(--font-h);font-size:28px;color:var(--chalk);margin-bottom:24px;font-weight:400">Session Booking Form</h3>
+    <form id="bookForm">
+      <div class="fr2">
+        <div class="fg"><label>Your Name</label><input type="text" placeholder="Full name" required/></div>
+        <div class="fg"><label>Phone / WhatsApp</label><input type="tel" placeholder="+254 7XX XXX XXX" required/></div>
+      </div>
+      <div class="fg"><label>Type of Session</label>
+        <select>
+          <option value="">Select session type...</option>
+          <option>Portrait Session (Individual)</option>
+          <option>Couple Session</option>
+          <option>Family Session</option>
+          <option>Graduation Photography</option>
+          <option>Birthday / Special Occasion</option>
+          <option>Corporate Headshots</option>
+          <option>Brand Photography</option>
+          <option>Event Photography</option>
+          <option>Other</option>
+        </select>
+      </div>
+      <div class="fr2">
+        <div class="fg"><label>Preferred Date</label><input type="date"/></div>
+        <div class="fg"><label>Time Preference</label>
+          <select>
+            <option>Morning (9am–12pm)</option>
+            <option>Afternoon (12pm–3pm)</option>
+            <option>Late Afternoon (3pm–5pm)</option>
+            <option>Flexible</option>
+          </select>
+        </div>
+      </div>
+      <div class="fg"><label>Number of People</label>
+        <select>
+          <option>Just me</option>
+          <option>2 people</option>
+          <option>3–5 people</option>
+          <option>6–10 people</option>
+          <option>10+ people</option>
+        </select>
+      </div>
+      <div class="fg"><label>Tell Us About Your Session</label><textarea rows="3" placeholder="Any specific ideas, style preferences, props you want, or questions you have..."></textarea></div>
+      <button type="submit" class="form-sub">Book Your Session →</button>
+      <p style="text-align:center;font-size:12px;color:var(--silver);margin-top:10px">We confirm within 1 hour during business hours</p>
+    </form>
+  </div>
+</div>
+</template>
+
+<!-- ═══ FOOTER ═══ -->
+<template id="t-footer">
+<footer>
+  <div class="container">
+    <div class="ft-grid fu">
+      <div>
+        <div class="ft-logo-name">WASAMU</div>
+        <div class="ft-logo-tag">Photography Studio · Nairobi</div>
+        <p class="ft-desc">Professional portrait, graduation, family, and event photography. Greenhouse Mall, Ngong Road, Nairobi. Rated 4.8 stars.</p>
+      </div>
+      <div class="ft-col"><h4>Navigate</h4><ul><li><a onclick="go('home')">Home</a></li><li><a onclick="go('services')">Services</a></li><li><a onclick="go('portfolio')">Portfolio</a></li><li><a onclick="go('contact')">Book a Session</a></li></ul></div>
+      <div class="ft-col"><h4>Services</h4><ul><li>Portrait Photography</li><li>Graduation Shoots</li><li>Family Sessions</li><li>Event Photography</li><li>Corporate Headshots</li></ul></div>
+      <div class="ft-col"><h4>Find Us</h4><ul><li>Greenhouse Mall</li><li>Ngong Road, Nairobi</li><li><a href="tel:+254757006658">+254 757 006 658</a></li><li>Mon–Sat: 9am–5pm</li><li><a href="https://wa.me/254757006658" target="_blank">WhatsApp Us</a></li></ul></div>
+    </div>
+    <div class="ft-bot">
+      <p>© 2025 Wasamu Photography Studio. All rights reserved.</p>
+      <p class="ft-credit">✦ Demo built by Visuoscope Limited</p>
+    </div>
+  </div>
+</footer>
+</template>
+
+<script>
+let cur='home';const app=document.getElementById('app');
+function go(page){
+  if(page===cur&&app.innerHTML){window.scrollTo({top:0,behavior:'smooth'});return}
+  app.classList.add('fading');
+  setTimeout(()=>{
+    cur=page;const tpl=document.getElementById('t-'+page);const ft=document.getElementById('t-footer');
+    if(!tpl)return;app.innerHTML=tpl.innerHTML+ft.innerHTML;app.classList.remove('fading');
+    window.scrollTo({top:0,behavior:'instant'});updateNav();initPage(page);revealImgs();
+  },200);
+}
+const nav=document.getElementById('nav');
+window.addEventListener('scroll',()=>nav.classList.toggle('solid',window.scrollY>50));
+document.getElementById('hbg').addEventListener('click',()=>nav.classList.toggle('open'));
+function updateNav(){
+  document.querySelectorAll('.nav-links a').forEach(a=>a.classList.remove('active'));
+  const m={home:0,services:1,portfolio:2,contact:3};const links=document.querySelectorAll('.nav-links a');
+  if(links[m[cur]])links[m[cur]].classList.add('active');
+}
+function initPage(page){
+  setTimeout(()=>{
+    const obs=new IntersectionObserver((entries)=>{entries.forEach((e,i)=>{if(e.isIntersecting)setTimeout(()=>e.target.classList.add('vis'),i*80)});},{threshold:.07});
+    document.querySelectorAll('.fu').forEach(el=>obs.observe(el));
+  },50);
+  if(page==='contact'){
+    const form=document.getElementById('bookForm');
+    if(form)form.addEventListener('submit',function(e){
+      e.preventDefault();const btn=this.querySelector('button[type="submit"]');
+      btn.textContent='✓ Booking request received — we\'ll confirm your session shortly!';btn.style.background='var(--gold-l)';btn.disabled=true;
+    });
+  }
+}
+function revealImgs(){
+  setTimeout(()=>{document.querySelectorAll('img').forEach(img=>{img.style.transition='opacity .4s';if(img.complete)img.style.opacity='1';else{img.style.opacity='0';img.onload=()=>img.style.opacity='1'}});},80);
+}
+go('home');
+</script>
+</body>
+</html>
